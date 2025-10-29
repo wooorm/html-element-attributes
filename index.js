@@ -367,6 +367,7 @@ export const htmlElementAttributes = {
     'readonly',
     'required',
     'rows',
+    'type',
     'wrap'
   ],
   tfoot: ['align', 'char', 'charoff', 'valign'],
